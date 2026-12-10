@@ -163,8 +163,7 @@ Standard library only. Python 3.9+. Nothing is fetched at run time.
 git clone https://github.com/aidless/vci-audit.git vci-audit && cd vci-audit
 python3 -m venv .venv && . .venv/bin/activate
 pip install -e ".[dev]"    # editable install + the `vci` console script
-python3 -m pytest -q       # 232 tests locally; a clean clone passes 222, skips 2
-                           # (work/-dependent modules self-skip)
+python3 -m pytest -q       # 226 passed, 2 skipped on a clean editable clone (2026-12-11)
 ```
 
 Verified from a clean clone: `pip install -e .` builds an editable wheel, `from vci import
